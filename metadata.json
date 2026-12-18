@@ -1,0 +1,6 @@
+{
+  "name": "Defa Shop",
+  "description": "Toko online perabotan rumah tangga hangat dan lengkap untuk Pelanggan dan Mitra Reseller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
